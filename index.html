@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="AIしごと診断、Linorbi、月あかり占いのサポートとプライバシーポリシー">
+  <meta name="color-scheme" content="dark">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+  <title>アプリサポート</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #0b1020;
+      --surface: #141b31;
+      --surface-hover: #1a2340;
+      --text: #edf1f8;
+      --muted: #a9b2c7;
+      --line: #2b3655;
+      --accent: #8ecbff;
+    }
+
+    * { box-sizing: border-box; }
+
+    html { overflow-wrap: anywhere; }
+
+    body {
+      margin: 0;
+      background:
+        radial-gradient(circle at top, rgba(83, 116, 180, .18), transparent 28rem),
+        var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans JP", sans-serif;
+      line-height: 1.75;
+    }
+
+    main {
+      width: min(100% - 32px, 720px);
+      margin: 0 auto;
+      padding: 56px 0 48px;
+    }
+
+    h1 {
+      margin: 0;
+      font-size: clamp(1.8rem, 7vw, 2.6rem);
+      line-height: 1.3;
+      letter-spacing: .02em;
+    }
+
+    h2 {
+      margin: 48px 0 12px;
+      font-size: 1.25rem;
+    }
+
+    p { margin: 12px 0 0; }
+
+    .lead {
+      max-width: 38rem;
+      color: var(--muted);
+      font-size: 1.02rem;
+    }
+
+    .apps {
+      display: grid;
+      gap: 14px;
+      margin-top: 28px;
+    }
+
+    .app-link {
+      display: block;
+      padding: 20px;
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      background: var(--surface);
+      color: var(--text);
+      text-decoration: none;
+      transition: background-color .15s ease, border-color .15s ease;
+    }
+
+    .app-link:hover {
+      background: var(--surface-hover);
+      border-color: #52658f;
+    }
+
+    .app-link:focus-visible,
+    .mail-link:focus-visible {
+      outline: 3px solid var(--accent);
+      outline-offset: 4px;
+    }
+
+    .app-name {
+      display: block;
+      font-size: 1.1rem;
+      font-weight: 700;
+    }
+
+    .app-action {
+      display: block;
+      margin-top: 4px;
+      color: var(--muted);
+      font-size: .9rem;
+    }
+
+    .support {
+      margin-top: 16px;
+      padding: 22px;
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      background: rgba(20, 27, 49, .72);
+    }
+
+    .support p:first-child { margin-top: 0; }
+
+    .mail-link {
+      display: inline-block;
+      margin-top: 12px;
+      color: var(--accent);
+      font-weight: 700;
+      text-underline-offset: .2em;
+    }
+
+    footer {
+      margin-top: 48px;
+      padding-top: 20px;
+      border-top: 1px solid var(--line);
+      color: var(--muted);
+      font-size: .84rem;
+    }
+
+    @media (max-width: 380px) {
+      main { width: min(100% - 24px, 720px); padding-top: 36px; }
+      .app-link, .support { padding: 17px; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .app-link { transition: none; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>アプリサポート</h1>
+      <p class="lead">各アプリのプライバシーポリシーをご確認いただけます。お問い合わせは、下記のサポート窓口へご連絡ください。</p>
+    </header>
+
+    <nav class="apps" aria-label="アプリ別プライバシーポリシー">
+      <a class="app-link" href="ai-shindan/privacy.html">
+        <span class="app-name">AIしごと診断</span>
+        <span class="app-action">プライバシーポリシーを見る</span>
+      </a>
+      <a class="app-link" href="linorbi/privacy.html">
+        <span class="app-name">Linorbi</span>
+        <span class="app-action">プライバシーポリシーを見る</span>
+      </a>
+      <a class="app-link" href="tsukiakari/privacy.html">
+        <span class="app-name">月あかり占い</span>
+        <span class="app-action">プライバシーポリシーを見る</span>
+      </a>
+    </nav>
+
+    <section aria-labelledby="support-title">
+      <h2 id="support-title">サポート窓口</h2>
+      <div class="support">
+        <p>アプリに関するお問い合わせは、メールで受け付けています。</p>
+        <a class="mail-link" href="mailto:rikuzenfourth@gmail.com">rikuzenfourth@gmail.com</a>
+      </div>
+    </section>
+
+    <footer>開発者: 石田祐太</footer>
+  </main>
+</body>
+</html>
