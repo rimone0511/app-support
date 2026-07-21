@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="ja"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Instagram 連携の受け取り口</title>
+<style>
+ body{font-family:system-ui,-apple-system,"Segoe UI",sans-serif;margin:0;padding:24px;background:#fafafa;color:#111}
+ .card{max-width:720px;margin:0 auto;background:#fff;border-radius:16px;padding:24px;box-shadow:0 2px 12px rgba(0,0,0,.08)}
+ h1{font-size:20px;margin:0 0 12px}
+ code{display:block;word-break:break-all;background:#f2f2f2;border-radius:8px;padding:14px;font-size:15px;margin:12px 0}
+ .ok{color:#0a7d32;font-weight:700}.ng{color:#c00;font-weight:700}
+ p{line-height:1.7;font-size:15px}
+</style></head><body><div class="card">
+<h1>Instagram 連携の受け取り口</h1>
+<p id="msg">読み取り中…</p>
+<code id="code"></code>
+<p>この画面はアカウント連携の受け取りだけをする場所です。ここに出た文字は自動で読み取られます。</p>
+</div>
+<script>
+ var p = new URLSearchParams(location.search);
+ var c = p.get('code'), e = p.get('error_description') || p.get('error');
+ var m = document.getElementById('msg'), b = document.getElementById('code');
+ if (c) { m.innerHTML = '<span class="ok">連携できました。</span>この画面は閉じて大丈夫です。'; b.textContent = c; }
+ else if (e) { m.innerHTML = '<span class="ng">うまくいきませんでした。</span>'; b.textContent = e; }
+ else { m.textContent = 'まだ何も届いていません。'; b.textContent = '(なし)'; }
+</script></body></html>
