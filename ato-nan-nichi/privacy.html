@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="あと何日？のプライバシーポリシー">
+  <meta name="color-scheme" content="light">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+  <title>プライバシーポリシー | あと何日？</title>
+  <style>
+    :root { color-scheme: light; --bg: #f5faff; --surface: #eaf4fd; --text: #203040; --muted: #607080; --accent: #4A90D9; --line: #cddff0; }
+    * { box-sizing: border-box; }
+    html { overflow-wrap: anywhere; }
+    body { margin: 0; background: var(--bg); color: var(--text); font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans JP", sans-serif; line-height: 1.9; }
+    main { width: min(100% - 32px, 680px); margin: 0 auto; padding: 44px 0 56px; }
+    .back { display: inline-block; margin-bottom: 28px; color: var(--muted); text-decoration: none; }
+    .back:hover { color: var(--text); }
+    .back:focus-visible, a:focus-visible { outline: 3px solid var(--accent); outline-offset: 4px; }
+    h1 { margin: 0; color: var(--accent); font-size: clamp(1.55rem, 6vw, 2.05rem); line-height: 1.4; }
+    .intro { margin-top: 18px; color: var(--muted); }
+    h2 { margin: 2.4em 0 .7em; padding-bottom: .35em; border-bottom: 1px solid var(--line); color: var(--accent); font-size: 1.13rem; line-height: 1.5; }
+    h3 { margin: 1.8em 0 .5em; color: #2468a8; font-size: 1rem; }
+    p { margin: .8em 0; }
+    ul { margin: .8em 0; padding-left: 1.35em; }
+    li + li { margin-top: .45em; }
+    strong { color: #15558f; }
+    a { color: #2468a8; text-underline-offset: .2em; }
+    .notice { margin-top: 1.2em; padding: 16px 18px; border: 1px solid var(--line); border-radius: 12px; background: var(--surface); }
+    .dates { margin-top: 2.5em; padding-top: 1.3em; border-top: 1px solid var(--line); color: var(--muted); font-size: .9rem; }
+    .dates p { margin: .2em 0; }
+    footer { margin-top: 3em; color: var(--muted); font-size: .84rem; }
+    @media (max-width: 380px) { main { width: min(100% - 24px, 680px); padding-top: 30px; } .notice { padding: 14px; } }
+  </style>
+</head>
+<body>
+  <main>
+    <a class="back" href="../index.html">← アプリサポートへ戻る</a>
+    <article>
+      <h1>あと何日？ プライバシーポリシー</h1>
+      <p class="intro">「あと何日？」(以下「本アプリ」)は、石田祐太(以下「開発者」)が提供するアプリです。本アプリにおけるユーザーの情報の取り扱いについて、以下のとおり定めます。</p>
+
+      <h2>開発者が収集する情報</h2>
+      <p><strong>開発者自身は、ユーザーが登録した予定の名前や日付を収集しません。</strong></p>
+      <ul>
+        <li>予定の名前と日付は、すべてユーザーの端末内に保存されます</li>
+        <li>予定の名前と日付は、開発者のサーバーへ送信されません</li>
+        <li>通知は端末内のローカル通知のみを使用します</li>
+      </ul>
+
+      <h2>アクセス解析について</h2>
+      <p><strong>本アプリは、利用状況を把握するためにアクセス解析ツール「PostHog」を利用しています。</strong>
+        アプリの使い勝手を改善する目的にのみ使用し、広告の配信や第三者への提供には使用しません。</p>
+      <h3>送信されるもの</h3>
+      <ul>
+        <li>アプリを開いた・閉じた・更新した、といった利用のタイミング</li>
+        <li>どの画面を見たか(画面の名前のみ)</li>
+        <li>端末の種類・OSのバージョン・アプリのバージョン・言語設定</li>
+        <li>同じ端末かどうかを見分けるための、無作為に作られた識別子(お客様個人を特定できるものではありません)</li>
+      </ul>
+      <h3>送信されないもの</h3>
+      <ul>
+        <li><strong>お客様が入力した内容そのもの</strong>(氏名・自由記述・保存した記録の中身)</li>
+        <li><strong>結果や記録の中身</strong>。あらかじめ許可した項目名だけを送る仕組みにしており、それ以外の項目は送信直前に自動で取り除かれます</li>
+        <li>画面の録画・操作の録画は行いません</li>
+        <li>位置情報・連絡先・写真などの端末内のデータ</li>
+      </ul>
+      <h3>いつでも止められます</h3>
+      <div class="notice">
+        <p><strong>本アプリの「設定」画面に「利用状況の送信」のオン・オフがあります。</strong>
+          オフにすると、その時点から一切送信されなくなります。オフにしても本アプリの機能に制限はありません。</p>
+        <p>また、<strong>アプリを起動した直後は必ず「送らない」状態から始まります</strong>。
+          保存された設定を読み込んでから初めて送信を開始するため、お客様が選ぶ前に情報が送られることはありません。</p>
+      </div>
+      <p>データは PostHog Inc. のサーバー(米国)へ送信され、同社のプライバシーポリシーに従って取り扱われます。
+        送信済みのデータの削除をご希望の場合は、本ページ末尾の連絡先までお知らせください。</p>
+      <ul>
+        <li><a href="https://posthog.com/privacy" rel="external">PostHog のプライバシーポリシー</a></li>
+      </ul>
+
+      <h2>広告について(第三者による情報の取得)</h2>
+      <p><strong>本アプリは、Google が提供する広告配信サービス「Google AdMob」を利用しています。</strong></p>
+      <p>Google AdMob は、ユーザーの興味に応じた広告を表示するために、<strong>広告識別子(Advertising ID / IDFA)などの情報を自動的に取得する場合があります</strong>。これらの情報は Google によって取得・利用されるものであり、開発者がその内容を閲覧・保存することはありません。</p>
+      <p>Google によるデータの取り扱いについては、以下をご確認ください。</p>
+      <ul>
+        <li><a href="https://policies.google.com/privacy" rel="external">Google のプライバシーポリシー</a></li>
+        <li><a href="https://policies.google.com/technologies/partner-sites" rel="external">広告におけるデータ使用について</a></li>
+      </ul>
+
+      <h3>広告のパーソナライズを望まない場合</h3>
+      <div class="notice">
+        <ul>
+          <li>iOS: 「設定 → プライバシーとセキュリティ → トラッキング」からアプリによるトラッキングを拒否できます。<strong>拒否しても本アプリの機能に制限はありません</strong></li>
+          <li>Android: 「設定 → Google → 広告」から広告IDを削除・リセットできます</li>
+        </ul>
+      </div>
+
+      <h3>欧州経済領域(EEA)・英国での同意</h3>
+      <p>欧州経済領域(EEA)または英国では、広告に関する同意画面が表示されます。ユーザーは、その画面で同意する内容を選べます。</p>
+
+      <h2>データの共有・売却について</h2>
+      <p>開発者は、ユーザーのデータを第三者へ販売・譲渡しません。上記のアクセス解析と広告配信に伴う情報の取得を除き、第三者へのデータ提供は行いません。</p>
+
+      <h2>本ポリシーの変更</h2>
+      <p>本ポリシーの内容は、必要に応じて変更することがあります。重要な変更がある場合は、本ページ上でお知らせします。</p>
+
+      <h2>お問い合わせ</h2>
+      <p>本ポリシーに関するお問い合わせは、以下までお願いします。</p>
+      <ul>
+        <li>開発者: 石田祐太</li>
+        <li>連絡先: <a href="mailto:rikuzenfourth@gmail.com">rikuzenfourth@gmail.com</a></li>
+      </ul>
+
+      <div class="dates">
+        <p>制定日: 2026年7月29日</p>
+        <p>最終更新日: 2026年7月29日</p>
+      </div>
+    </article>
+    <footer>あと何日？</footer>
+  </main>
+</body>
+</html>
